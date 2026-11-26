@@ -1,0 +1,6 @@
+{
+  "name": "TruthLens AI",
+  "description": "Multimodal NLP and CNN Deepfake Detection — Text Detection (BERT, RoBERTa, DistilBERT, DeBERTa-v3, TF-IDF), CNN Image Detection (XceptionNet, EfficientNet-B0, ResNet-50, DenseNet-121), Multimodal Fusion, Grad-CAM XAI, and Dataset Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

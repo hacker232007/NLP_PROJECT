@@ -1,0 +1,40 @@
+# TruthLens AI — Multimodal Deepfake & Fake Content Detection Backend Dependencies
+# Compatible with Python 3.10 / 3.11 (Google Colab GPU & Local FastAPI)
+
+# Web Framework & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+python-multipart>=0.0.12
+
+# Deep Learning & Vision Backbones (CNN-Only)
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=1.0.9
+safetensors>=0.4.5
+
+# Machine Learning & Experiment Evaluation
+numpy>=1.26.4
+pandas>=2.2.2
+scikit-learn>=1.5.1
+
+# Image Processing & Preprocessing
+opencv-python-headless>=4.10.0
+pillow>=10.4.0
+
+# Explainability (Grad-CAM & Text Attribution)
+grad-cam>=1.5.2
+shap>=0.45.0
+lime>=0.2.0.1
+
+# Visualization
+matplotlib>=3.9.2
+
+# NLP / Text Classification Models
+transformers>=4.44.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+joblib>=1.4.0
+
+# Gemini Explanation Assistant
+google-genai>=1.0.0

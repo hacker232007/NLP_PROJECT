@@ -1,0 +1,3322 @@
+{
+  "project": "TruthLens AI",
+  "checkpoint_manifests": [
+    {
+      "file": "backend\\checkpoints\\image\\densenet121.pt.manifest.json",
+      "model_id": "densenet121",
+      "modality": "image",
+      "architecture": "Densely Connected CNN",
+      "model_version": "v1.0.0",
+      "dataset_name": "truthlens_real_vs_ai_images",
+      "checkpoint_verified": true,
+      "model_size_mb": 27.135,
+      "param_count": 6955906,
+      "training_config": {
+        "model_id": "densenet121",
+        "backbone_id": "densenet121",
+        "input_size": 224,
+        "epochs": 5,
+        "batch_size": 2,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 2,
+        "use_class_weights": true,
+        "fp16": false,
+        "seed": 42,
+        "model_version": "v1.0.0",
+        "use_face_crop": false
+      },
+      "train_metrics": null,
+      "val_metrics": {
+        "accuracy": 0.9586,
+        "precision_macro": 0.9555,
+        "recall_macro": 0.9605,
+        "f1_macro": 0.9576,
+        "precision_weighted": 0.9594,
+        "recall_weighted": 0.9586,
+        "f1_weighted": 0.9587,
+        "roc_auc": 0.994,
+        "pr_auc": 0.9949,
+        "ece": 0.03219,
+        "confusion_matrix": [
+          [
+            13676,
+            393
+          ],
+          [
+            1004,
+            18637
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.931607629427793,
+            "recall": 0.9720662449356742,
+            "f1-score": 0.9514070054610595,
+            "support": 14069.0
+          },
+          "FAKE": {
+            "precision": 0.9793483972674724,
+            "recall": 0.9488824397943079,
+            "f1-score": 0.9638747381758941,
+            "support": 19641.0
+          },
+          "accuracy": 0.9585582913082171,
+          "macro avg": {
+            "precision": 0.9554780133476326,
+            "recall": 0.9604743423649911,
+            "f1-score": 0.9576408718184768,
+            "support": 33710.0
+          },
+          "weighted avg": {
+            "precision": 0.9594236015766847,
+            "recall": 0.9585582913082171,
+            "f1-score": 0.9586712812917348,
+            "support": 33710.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9936,
+          "abstention_rate": 0.0064,
+          "covered_samples": 33493,
+          "abstained_samples": 217,
+          "covered_accuracy": 0.9618,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9586
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9976,
+              "covered_accuracy": 0.9599
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9949,
+              "covered_accuracy": 0.9611
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9919,
+              "covered_accuracy": 0.9626
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.989,
+              "covered_accuracy": 0.9639
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.986,
+              "covered_accuracy": 0.9653
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9821,
+              "covered_accuracy": 0.967
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9779,
+              "covered_accuracy": 0.9685
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.9723,
+              "covered_accuracy": 0.9709
+            }
+          ]
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9223,
+        "precision_macro": 0.9228,
+        "recall_macro": 0.9222,
+        "f1_macro": 0.9223,
+        "precision_weighted": 0.9227,
+        "recall_weighted": 0.9223,
+        "f1_weighted": 0.9223,
+        "roc_auc": 0.9786,
+        "pr_auc": 0.9794,
+        "ece": 0.05885,
+        "confusion_matrix": [
+          [
+            4908,
+            505
+          ],
+          [
+            342,
+            5150
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9348571428571428,
+            "recall": 0.9067060779604655,
+            "f1-score": 0.9205664447153709,
+            "support": 5413.0
+          },
+          "FAKE": {
+            "precision": 0.9106984969053935,
+            "recall": 0.937727603787327,
+            "f1-score": 0.9240154301605813,
+            "support": 5492.0
+          },
+          "accuracy": 0.922329206785878,
+          "macro avg": {
+            "precision": 0.9227778198812682,
+            "recall": 0.9222168408738962,
+            "f1-score": 0.9222909374379761,
+            "support": 10905.0
+          },
+          "weighted avg": {
+            "precision": 0.9226903126355007,
+            "recall": 0.922329206785878,
+            "f1-score": 0.9223034303242748,
+            "support": 10905.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9874,
+          "abstention_rate": 0.0126,
+          "covered_samples": 10768,
+          "abstained_samples": 137,
+          "covered_accuracy": 0.9269,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9223
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9942,
+              "covered_accuracy": 0.9243
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9894,
+              "covered_accuracy": 0.9262
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9837,
+              "covered_accuracy": 0.9278
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9772,
+              "covered_accuracy": 0.9306
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9702,
+              "covered_accuracy": 0.9334
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9621,
+              "covered_accuracy": 0.9363
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.953,
+              "covered_accuracy": 0.9387
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.9402,
+              "covered_accuracy": 0.9433
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "backend\\checkpoints\\image\\efficientnet_b0.pt.manifest.json",
+      "model_id": "efficientnet_b0",
+      "modality": "image",
+      "architecture": "Compound-Scaled CNN",
+      "model_version": "v1.0.0",
+      "dataset_name": "truthlens_real_vs_ai_images",
+      "checkpoint_verified": true,
+      "model_size_mb": 15.588,
+      "param_count": 4010110,
+      "training_config": {
+        "model_id": "efficientnet_b0",
+        "backbone_id": "efficientnet_b0",
+        "input_size": 224,
+        "epochs": 5,
+        "batch_size": 4,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 2,
+        "use_class_weights": true,
+        "fp16": true,
+        "seed": 42,
+        "model_version": "v1.0.0",
+        "use_face_crop": false
+      },
+      "train_metrics": null,
+      "val_metrics": {
+        "accuracy": 0.9505,
+        "precision_macro": 0.947,
+        "recall_macro": 0.953,
+        "f1_macro": 0.9495,
+        "precision_weighted": 0.9518,
+        "recall_weighted": 0.9505,
+        "f1_weighted": 0.9507,
+        "roc_auc": 0.9887,
+        "pr_auc": 0.9918,
+        "ece": 0.03876,
+        "confusion_matrix": [
+          [
+            13620,
+            449
+          ],
+          [
+            1220,
+            18421
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9177897574123989,
+            "recall": 0.9680858625346507,
+            "f1-score": 0.9422671140475285,
+            "support": 14069.0
+          },
+          "FAKE": {
+            "precision": 0.976205617382088,
+            "recall": 0.9378850364034418,
+            "f1-score": 0.9566617330113474,
+            "support": 19641.0
+          },
+          "accuracy": 0.9504894690002966,
+          "macro avg": {
+            "precision": 0.9469976873972434,
+            "recall": 0.9529854494690462,
+            "f1-score": 0.9494644235294379,
+            "support": 33710.0
+          },
+          "weighted avg": {
+            "precision": 0.9518255303481646,
+            "recall": 0.9504894690002966,
+            "f1-score": 0.9506540826345462,
+            "support": 33710.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9935,
+          "abstention_rate": 0.0065,
+          "covered_samples": 33490,
+          "abstained_samples": 220,
+          "covered_accuracy": 0.9531,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9505
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9974,
+              "covered_accuracy": 0.9514
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9946,
+              "covered_accuracy": 0.9525
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9916,
+              "covered_accuracy": 0.9538
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9879,
+              "covered_accuracy": 0.9554
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9833,
+              "covered_accuracy": 0.9574
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9778,
+              "covered_accuracy": 0.9598
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9722,
+              "covered_accuracy": 0.9622
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.965,
+              "covered_accuracy": 0.9649
+            }
+          ]
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9033,
+        "precision_macro": 0.9035,
+        "recall_macro": 0.9032,
+        "f1_macro": 0.9032,
+        "precision_weighted": 0.9034,
+        "recall_weighted": 0.9033,
+        "f1_weighted": 0.9032,
+        "roc_auc": 0.9617,
+        "pr_auc": 0.9604,
+        "ece": 0.07554,
+        "confusion_matrix": [
+          [
+            4831,
+            582
+          ],
+          [
+            473,
+            5019
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9108220211161387,
+            "recall": 0.8924810641049326,
+            "f1-score": 0.9015582719044509,
+            "support": 5413.0
+          },
+          "FAKE": {
+            "precision": 0.8960899839314408,
+            "recall": 0.9138747268754552,
+            "f1-score": 0.9048949788154692,
+            "support": 5492.0
+          },
+          "accuracy": 0.9032553874369555,
+          "macro avg": {
+            "precision": 0.9034560025237898,
+            "recall": 0.9031778954901939,
+            "f1-score": 0.9032266253599601,
+            "support": 10905.0
+          },
+          "weighted avg": {
+            "precision": 0.9034026402616351,
+            "recall": 0.9032553874369555,
+            "f1-score": 0.9032387115518891,
+            "support": 10905.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9894,
+          "abstention_rate": 0.0106,
+          "covered_samples": 10789,
+          "abstained_samples": 116,
+          "covered_accuracy": 0.9077,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9033
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9944,
+              "covered_accuracy": 0.9059
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9903,
+              "covered_accuracy": 0.9076
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9854,
+              "covered_accuracy": 0.9095
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9789,
+              "covered_accuracy": 0.9117
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9719,
+              "covered_accuracy": 0.9141
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9621,
+              "covered_accuracy": 0.9179
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9475,
+              "covered_accuracy": 0.9216
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.9297,
+              "covered_accuracy": 0.9267
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "backend\\checkpoints\\image\\resnet50.pt.manifest.json",
+      "model_id": "resnet50",
+      "modality": "image",
+      "architecture": "Residual CNN",
+      "model_version": "v1.0.0",
+      "dataset_name": "truthlens_real_vs_ai_images",
+      "checkpoint_verified": true,
+      "model_size_mb": 90.003,
+      "param_count": 23512130,
+      "training_config": {
+        "model_id": "resnet50",
+        "backbone_id": "resnet50",
+        "input_size": 224,
+        "epochs": 5,
+        "batch_size": 4,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 2,
+        "use_class_weights": true,
+        "fp16": true,
+        "seed": 42,
+        "model_version": "v1.0.0",
+        "use_face_crop": false
+      },
+      "train_metrics": null,
+      "val_metrics": {
+        "accuracy": 0.8991,
+        "precision_macro": 0.8972,
+        "recall_macro": 0.9081,
+        "f1_macro": 0.8981,
+        "precision_weighted": 0.9093,
+        "recall_weighted": 0.8991,
+        "f1_weighted": 0.8997,
+        "roc_auc": 0.9722,
+        "pr_auc": 0.9806,
+        "ece": 0.04424,
+        "confusion_matrix": [
+          [
+            13550,
+            519
+          ],
+          [
+            2884,
+            16757
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.8245101618595595,
+            "recall": 0.9631103845333713,
+            "f1-score": 0.8884372028980756,
+            "support": 14069.0
+          },
+          "FAKE": {
+            "precision": 0.9699583236860384,
+            "recall": 0.8531642991701034,
+            "f1-score": 0.9078202454153913,
+            "support": 19641.0
+          },
+          "accuracy": 0.8990507267873035,
+          "macro avg": {
+            "precision": 0.897234242772799,
+            "recall": 0.9081373418517373,
+            "f1-score": 0.8981287241567335,
+            "support": 33710.0
+          },
+          "weighted avg": {
+            "precision": 0.909254965966171,
+            "recall": 0.8990507267873035,
+            "f1-score": 0.899730657009099,
+            "support": 33710.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9555,
+          "abstention_rate": 0.0445,
+          "covered_samples": 32211,
+          "abstained_samples": 1499,
+          "covered_accuracy": 0.9155,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.8991
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9784,
+              "covered_accuracy": 0.9077
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9613,
+              "covered_accuracy": 0.9139
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9459,
+              "covered_accuracy": 0.9184
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9298,
+              "covered_accuracy": 0.9236
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9146,
+              "covered_accuracy": 0.9281
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.897,
+              "covered_accuracy": 0.9331
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.8744,
+              "covered_accuracy": 0.9382
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.8417,
+              "covered_accuracy": 0.9476
+            }
+          ]
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.8545,
+        "precision_macro": 0.856,
+        "recall_macro": 0.8547,
+        "f1_macro": 0.8544,
+        "precision_weighted": 0.8561,
+        "recall_weighted": 0.8545,
+        "f1_weighted": 0.8543,
+        "roc_auc": 0.9229,
+        "pr_auc": 0.9337,
+        "ece": 0.06278,
+        "confusion_matrix": [
+          [
+            4802,
+            611
+          ],
+          [
+            976,
+            4516
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.8310834198684666,
+            "recall": 0.8871235913541474,
+            "f1-score": 0.8581896166562416,
+            "support": 5413.0
+          },
+          "FAKE": {
+            "precision": 0.8808269943436707,
+            "recall": 0.8222869628550619,
+            "f1-score": 0.8505508993313872,
+            "support": 5492.0
+          },
+          "accuracy": 0.8544704264099037,
+          "macro avg": {
+            "precision": 0.8559552071060686,
+            "recall": 0.8547052771046046,
+            "f1-score": 0.8543702579938144,
+            "support": 10905.0
+          },
+          "weighted avg": {
+            "precision": 0.8561353878664328,
+            "recall": 0.8544704264099037,
+            "f1-score": 0.8543425890956639,
+            "support": 10905.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9055,
+          "abstention_rate": 0.0945,
+          "covered_samples": 9875,
+          "abstained_samples": 1030,
+          "covered_accuracy": 0.8797,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.8545
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9497,
+              "covered_accuracy": 0.8688
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9166,
+              "covered_accuracy": 0.8771
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.8868,
+              "covered_accuracy": 0.884
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.8599,
+              "covered_accuracy": 0.8918
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.8343,
+              "covered_accuracy": 0.8972
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.8067,
+              "covered_accuracy": 0.9029
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.7748,
+              "covered_accuracy": 0.91
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.729,
+              "covered_accuracy": 0.9226
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "backend\\checkpoints\\image\\xception.pt.manifest.json",
+      "model_id": "xception",
+      "modality": "image",
+      "architecture": "Depthwise Separable CNN",
+      "model_version": "v1.0.0",
+      "dataset_name": "truthlens_real_vs_ai_images",
+      "checkpoint_verified": true,
+      "model_size_mb": 79.688,
+      "param_count": 20811050,
+      "training_config": {
+        "model_id": "xception",
+        "backbone_id": "xception",
+        "input_size": 299,
+        "epochs": 5,
+        "batch_size": 2,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001,
+        "patience": 2,
+        "use_class_weights": true,
+        "fp16": false,
+        "seed": 42,
+        "model_version": "v1.0.0",
+        "use_face_crop": false
+      },
+      "train_metrics": null,
+      "val_metrics": {
+        "accuracy": 0.9476,
+        "precision_macro": 0.9439,
+        "recall_macro": 0.9508,
+        "f1_macro": 0.9466,
+        "precision_weighted": 0.9494,
+        "recall_weighted": 0.9476,
+        "f1_weighted": 0.9478,
+        "roc_auc": 0.9913,
+        "pr_auc": 0.9931,
+        "ece": 0.03035,
+        "confusion_matrix": [
+          [
+            13651,
+            418
+          ],
+          [
+            1349,
+            18292
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9100666666666667,
+            "recall": 0.9702892885066459,
+            "f1-score": 0.9392135952389143,
+            "support": 14069.0
+          },
+          "FAKE": {
+            "precision": 0.977659005879209,
+            "recall": 0.9313171427116745,
+            "f1-score": 0.9539255821230216,
+            "support": 19641.0
+          },
+          "accuracy": 0.9475823197864135,
+          "macro avg": {
+            "precision": 0.9438628362729378,
+            "recall": 0.9508032156091601,
+            "f1-score": 0.946569588680968,
+            "support": 33710.0
+          },
+          "weighted avg": {
+            "precision": 0.9494490794365731,
+            "recall": 0.9475823197864135,
+            "f1-score": 0.9477854770066614,
+            "support": 33710.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9828,
+          "abstention_rate": 0.0172,
+          "covered_samples": 33130,
+          "abstained_samples": 580,
+          "covered_accuracy": 0.9542,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9476
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9916,
+              "covered_accuracy": 0.9508
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.985,
+              "covered_accuracy": 0.9533
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9795,
+              "covered_accuracy": 0.9554
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9737,
+              "covered_accuracy": 0.9575
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.967,
+              "covered_accuracy": 0.9607
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9593,
+              "covered_accuracy": 0.9638
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9487,
+              "covered_accuracy": 0.9681
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.9334,
+              "covered_accuracy": 0.9731
+            }
+          ]
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9242,
+        "precision_macro": 0.9247,
+        "recall_macro": 0.9243,
+        "f1_macro": 0.9242,
+        "precision_weighted": 0.9249,
+        "recall_weighted": 0.9242,
+        "f1_weighted": 0.9241,
+        "roc_auc": 0.9767,
+        "pr_auc": 0.9789,
+        "ece": 0.03475,
+        "confusion_matrix": [
+          [
+            5109,
+            304
+          ],
+          [
+            523,
+            4969
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9071377840909091,
+            "recall": 0.9438389063365971,
+            "f1-score": 0.9251244907197828,
+            "support": 5413.0
+          },
+          "FAKE": {
+            "precision": 0.9423478095960554,
+            "recall": 0.9047705753823744,
+            "f1-score": 0.9231769623780771,
+            "support": 5492.0
+          },
+          "accuracy": 0.9241632278771206,
+          "macro avg": {
+            "precision": 0.9247427968434823,
+            "recall": 0.9243047408594858,
+            "f1-score": 0.9241507265489299,
+            "support": 10905.0
+          },
+          "weighted avg": {
+            "precision": 0.9248703343040464,
+            "recall": 0.9241632278771206,
+            "f1-score": 0.9241436722280223,
+            "support": 10905.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9748,
+          "abstention_rate": 0.0252,
+          "covered_samples": 10630,
+          "abstained_samples": 275,
+          "covered_accuracy": 0.9336,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9242
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9896,
+              "covered_accuracy": 0.9287
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9791,
+              "covered_accuracy": 0.9328
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9678,
+              "covered_accuracy": 0.9363
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.9575,
+              "covered_accuracy": 0.94
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.9431,
+              "covered_accuracy": 0.9438
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.9276,
+              "covered_accuracy": 0.9476
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.9053,
+              "covered_accuracy": 0.9526
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.8714,
+              "covered_accuracy": 0.9615
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "backend\\checkpoints\\text\\tfidf_logreg.joblib.manifest.json",
+      "model_id": "tfidf_logreg",
+      "modality": "text",
+      "architecture": "TfidfVectorizer + LogisticRegression \u00b7 Linear Classifier",
+      "model_version": "v1.0.0",
+      "dataset_name": "hc3_human_vs_chatgpt",
+      "checkpoint_verified": true,
+      "model_size_mb": 1.138,
+      "param_count": null,
+      "training_config": {
+        "model_id": "tfidf_logreg",
+        "max_features": 25000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "c_reg": 1.0,
+        "seed": 42,
+        "model_version": "v1.0.0"
+      },
+      "train_metrics": null,
+      "val_metrics": {
+        "accuracy": 0.9557,
+        "precision_macro": 0.9478,
+        "recall_macro": 0.9551,
+        "f1_macro": 0.9513,
+        "precision_weighted": 0.9564,
+        "recall_weighted": 0.9557,
+        "f1_weighted": 0.9559,
+        "roc_auc": 0.9918,
+        "pr_auc": 0.9857,
+        "ece": 0.07153,
+        "confusion_matrix": [
+          [
+            7150,
+            321
+          ],
+          [
+            182,
+            3711
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.975177304964539,
+            "recall": 0.9570338642751974,
+            "f1-score": 0.9660204012700129,
+            "support": 7471.0
+          },
+          "FAKE": {
+            "precision": 0.9203869047619048,
+            "recall": 0.9532494220395582,
+            "f1-score": 0.9365299684542586,
+            "support": 3893.0
+          },
+          "accuracy": 0.9557374164026751,
+          "macro avg": {
+            "precision": 0.9477821048632219,
+            "recall": 0.9551416431573778,
+            "f1-score": 0.9512751848621357,
+            "support": 11364.0
+          },
+          "weighted avg": {
+            "precision": 0.9564075911323624,
+            "recall": 0.9557374164026751,
+            "f1-score": 0.9559177741183293,
+            "support": 11364.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9395,
+          "abstention_rate": 0.0605,
+          "covered_samples": 10676,
+          "abstained_samples": 688,
+          "covered_accuracy": 0.9773,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9557
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9749,
+              "covered_accuracy": 0.9665
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9486,
+              "covered_accuracy": 0.9747
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9235,
+              "covered_accuracy": 0.9807
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.8889,
+              "covered_accuracy": 0.9865
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.8474,
+              "covered_accuracy": 0.9903
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.7926,
+              "covered_accuracy": 0.9939
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.7203,
+              "covered_accuracy": 0.9965
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.6125,
+              "covered_accuracy": 0.9983
+            }
+          ]
+        }
+      },
+      "test_metrics": {
+        "accuracy": 0.9552,
+        "precision_macro": 0.9488,
+        "recall_macro": 0.9537,
+        "f1_macro": 0.9511,
+        "precision_weighted": 0.9556,
+        "recall_weighted": 0.9552,
+        "f1_weighted": 0.9553,
+        "roc_auc": 0.9912,
+        "pr_auc": 0.9853,
+        "ece": 0.07147,
+        "confusion_matrix": [
+          [
+            6939,
+            298
+          ],
+          [
+            202,
+            3722
+          ]
+        ],
+        "per_class": {
+          "REAL": {
+            "precision": 0.9717126452877748,
+            "recall": 0.9588227165952743,
+            "f1-score": 0.9652246487689525,
+            "support": 7237.0
+          },
+          "FAKE": {
+            "precision": 0.9258706467661691,
+            "recall": 0.9485219164118247,
+            "f1-score": 0.9370594159113796,
+            "support": 3924.0
+          },
+          "accuracy": 0.9552011468506406,
+          "macro avg": {
+            "precision": 0.948791646026972,
+            "recall": 0.9536723165035494,
+            "f1-score": 0.951142032340166,
+            "support": 11161.0
+          },
+          "weighted avg": {
+            "precision": 0.9555954512909304,
+            "recall": 0.9552011468506406,
+            "f1-score": 0.9553222767831882,
+            "support": 11161.0
+          }
+        },
+        "selective_prediction": {
+          "threshold": 0.62,
+          "coverage": 0.9403,
+          "abstention_rate": 0.0597,
+          "covered_samples": 10495,
+          "abstained_samples": 666,
+          "covered_accuracy": 0.9765,
+          "threshold_sweep": [
+            {
+              "threshold": 0.5,
+              "coverage": 1.0,
+              "covered_accuracy": 0.9552
+            },
+            {
+              "threshold": 0.55,
+              "coverage": 0.9751,
+              "covered_accuracy": 0.9659
+            },
+            {
+              "threshold": 0.6,
+              "coverage": 0.9505,
+              "covered_accuracy": 0.9736
+            },
+            {
+              "threshold": 0.65,
+              "coverage": 0.9211,
+              "covered_accuracy": 0.9804
+            },
+            {
+              "threshold": 0.7,
+              "coverage": 0.8888,
+              "covered_accuracy": 0.9852
+            },
+            {
+              "threshold": 0.75,
+              "coverage": 0.8491,
+              "covered_accuracy": 0.9904
+            },
+            {
+              "threshold": 0.8,
+              "coverage": 0.7957,
+              "covered_accuracy": 0.9937
+            },
+            {
+              "threshold": 0.85,
+              "coverage": 0.7185,
+              "covered_accuracy": 0.9964
+            },
+            {
+              "threshold": 0.9,
+              "coverage": 0.6051,
+              "covered_accuracy": 0.9984
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "other_metric_reports": [
+    {
+      "file": "data\\multimodal\\consistency_coco\\reports\\consistency_training_metrics.json",
+      "data": {
+        "dataset": "COCO 2017 image-text consistency",
+        "seed": 42,
+        "best_epoch": 2,
+        "best_validation_macro_f1": 0.9808332135409179,
+        "test_samples": 1200,
+        "baseline_cosine_similarity": {
+          "accuracy": 0.9808333333333333,
+          "precision": 0.9752883031301482,
+          "recall": 0.9866666666666667,
+          "macro_f1": 0.9808326811120656,
+          "roc_auc": 0.9973305555555556,
+          "confusion_matrix": [
+            [
+              585,
+              15
+            ],
+            [
+              8,
+              592
+            ]
+          ],
+          "classification_report": {
+            "MISMATCH": {
+              "precision": 0.9865092748735245,
+              "recall": 0.975,
+              "f1-score": 0.980720871751886,
+              "support": 600.0
+            },
+            "MATCH": {
+              "precision": 0.9752883031301482,
+              "recall": 0.9866666666666667,
+              "f1-score": 0.9809444904722452,
+              "support": 600.0
+            },
+            "accuracy": 0.9808333333333333,
+            "macro avg": {
+              "precision": 0.9808987890018364,
+              "recall": 0.9808333333333333,
+              "f1-score": 0.9808326811120656,
+              "support": 1200.0
+            },
+            "weighted avg": {
+              "precision": 0.9808987890018364,
+              "recall": 0.9808333333333333,
+              "f1-score": 0.9808326811120657,
+              "support": 1200.0
+            }
+          }
+        },
+        "multimodal_mlp": {
+          "accuracy": 0.9825,
+          "precision": 0.9849246231155779,
+          "recall": 0.98,
+          "macro_f1": 0.9824998906243163,
+          "roc_auc": 0.9967305555555555,
+          "confusion_matrix": [
+            [
+              591,
+              9
+            ],
+            [
+              12,
+              588
+            ]
+          ],
+          "classification_report": {
+            "MISMATCH": {
+              "precision": 0.9800995024875622,
+              "recall": 0.985,
+              "f1-score": 0.9825436408977556,
+              "support": 600.0
+            },
+            "MATCH": {
+              "precision": 0.9849246231155779,
+              "recall": 0.98,
+              "f1-score": 0.9824561403508771,
+              "support": 600.0
+            },
+            "accuracy": 0.9825,
+            "macro avg": {
+              "precision": 0.98251206280157,
+              "recall": 0.9824999999999999,
+              "f1-score": 0.9824998906243163,
+              "support": 1200.0
+            },
+            "weighted avg": {
+              "precision": 0.9825120628015702,
+              "recall": 0.9825,
+              "f1-score": 0.9824998906243163,
+              "support": 1200.0
+            }
+          }
+        },
+        "feature_dimension": 2049,
+        "model": "CLIP ViT-B-32 frozen embeddings + MLP",
+        "negative_sampling": "Random different-image captions within each split"
+      }
+    },
+    {
+      "file": "data\\multimodal\\consistency_coco\\reports\\hard_negative_metrics.json",
+      "data": {
+        "benchmark": "COCO visually similar image hard negatives",
+        "samples": 1200,
+        "positive_pairs": 600,
+        "hard_negative_pairs": 600,
+        "average_nearest_image_similarity": 0.6704122353593508,
+        "cosine_baseline": {
+          "accuracy": 0.6225,
+          "precision": 0.570877531340405,
+          "recall": 0.9866666666666667,
+          "macro_f1": 0.564782619486626,
+          "roc_auc": 0.8386916666666667,
+          "confusion_matrix": [
+            [
+              155,
+              445
+            ],
+            [
+              8,
+              592
+            ]
+          ]
+        },
+        "multimodal_mlp": {
+          "accuracy": 0.6391666666666667,
+          "precision": 0.5827552031714569,
+          "recall": 0.98,
+          "macro_f1": 0.5917402034541797,
+          "roc_auc": 0.8340375,
+          "confusion_matrix": [
+            [
+              179,
+              421
+            ],
+            [
+              12,
+              588
+            ]
+          ]
+        },
+        "limitation": "Automatically generated hard negatives are not human-verified. Some captions may also describe the target image."
+      }
+    }
+  ],
+  "database_inventory": [
+    {
+      "file": "data\\truthlens.db",
+      "size_mb": 265.53,
+      "tables": [
+        {
+          "name": "analyses",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "analysis_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_ref",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "final_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "model_predictions_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "gradcam_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "quality_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "gemini_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "dataset_registry",
+          "columns": [
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_rows",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_samples",
+              "type": "INTEGER"
+            },
+            {
+              "name": "real_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "fake_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "invalid_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "missing_modality_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "validation_status",
+              "type": "TEXT"
+            },
+            {
+              "name": "validation_report_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "split_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "datasets",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "upload_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_files",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_images",
+              "type": "INTEGER"
+            },
+            {
+              "name": "corrupted_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "license_or_provenance",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "detection_history",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "detection_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "input_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "selected_models_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "probabilities_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "risk_level",
+              "type": "TEXT"
+            },
+            {
+              "name": "fusion_strategy",
+              "type": "TEXT"
+            },
+            {
+              "name": "details_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "error_cases",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "ground_truth",
+              "type": "TEXT"
+            },
+            {
+              "name": "xception_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "efficientnet_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "resnet_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "vit_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "consensus_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "is_correct",
+              "type": "INTEGER"
+            },
+            {
+              "name": "error_category",
+              "type": "TEXT"
+            },
+            {
+              "name": "evidence_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "failure_explanation",
+              "type": "TEXT"
+            },
+            {
+              "name": "possible_improvement",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "densenet_prediction",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "experiments",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "experiment_key",
+              "type": "TEXT"
+            },
+            {
+              "name": "title",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "results_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "notes",
+              "type": "TEXT"
+            },
+            {
+              "name": "run_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "image_samples",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "file_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "file_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "blur_score",
+              "type": "REAL"
+            },
+            {
+              "name": "face_detected",
+              "type": "INTEGER"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "manipulation_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "license_or_provenance",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "model_evaluations",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "accuracy",
+              "type": "REAL"
+            },
+            {
+              "name": "precision_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "recall_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "f1_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "f1_weighted",
+              "type": "REAL"
+            },
+            {
+              "name": "roc_auc",
+              "type": "REAL"
+            },
+            {
+              "name": "pr_auc",
+              "type": "REAL"
+            },
+            {
+              "name": "train_time_sec",
+              "type": "REAL"
+            },
+            {
+              "name": "inference_time_ms",
+              "type": "REAL"
+            },
+            {
+              "name": "model_size_mb",
+              "type": "REAL"
+            },
+            {
+              "name": "param_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "ece",
+              "type": "REAL"
+            },
+            {
+              "name": "coverage",
+              "type": "REAL"
+            },
+            {
+              "name": "abstention_rate",
+              "type": "REAL"
+            },
+            {
+              "name": "confusion_matrix_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "loss_history_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "roc_curve_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "pr_curve_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "per_class_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "evaluated_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_version",
+              "type": "TEXT"
+            },
+            {
+              "name": "training_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "precision_weighted",
+              "type": "REAL"
+            },
+            {
+              "name": "recall_weighted",
+              "type": "REAL"
+            }
+          ]
+        },
+        {
+          "name": "model_metadata",
+          "columns": [
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "name",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "architecture",
+              "type": "TEXT"
+            },
+            {
+              "name": "backbone_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_file",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_version",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "training_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "val_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "test_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "is_selected_best",
+              "type": "INTEGER"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "multimodal_pairs",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "pair_key",
+              "type": "TEXT"
+            },
+            {
+              "name": "original_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "cleaned_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "text_sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "word_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "preprocessing_logs",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "step_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "details",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "sqlite_sequence",
+          "columns": [
+            {
+              "name": "name",
+              "type": ""
+            },
+            {
+              "name": "seq",
+              "type": ""
+            }
+          ]
+        },
+        {
+          "name": "text_datasets",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_rows",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_samples",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "invalid_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "text_column",
+              "type": "TEXT"
+            },
+            {
+              "name": "label_column",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "text_models",
+          "columns": [
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "name",
+              "type": "TEXT"
+            },
+            {
+              "name": "architecture",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_category",
+              "type": "TEXT"
+            },
+            {
+              "name": "backbone_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_file",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "text_samples",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "text_content",
+              "type": "TEXT"
+            },
+            {
+              "name": "cleaned_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "char_length",
+              "type": "INTEGER"
+            },
+            {
+              "name": "word_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "training_jobs",
+          "columns": [
+            {
+              "name": "job_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_ids_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "cli_command",
+              "type": "TEXT"
+            },
+            {
+              "name": "environment_note",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "data\\truthlens_backup.db",
+      "size_mb": 251.83,
+      "tables": [
+        {
+          "name": "analyses",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "analysis_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_ref",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "final_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "model_predictions_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "gradcam_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "quality_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "gemini_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "dataset_registry",
+          "columns": [
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_rows",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_samples",
+              "type": "INTEGER"
+            },
+            {
+              "name": "real_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "fake_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "invalid_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "missing_modality_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "validation_status",
+              "type": "TEXT"
+            },
+            {
+              "name": "validation_report_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "split_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "datasets",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "upload_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_files",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_images",
+              "type": "INTEGER"
+            },
+            {
+              "name": "corrupted_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "license_or_provenance",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "detection_history",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "detection_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "input_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "selected_models_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "probabilities_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "risk_level",
+              "type": "TEXT"
+            },
+            {
+              "name": "fusion_strategy",
+              "type": "TEXT"
+            },
+            {
+              "name": "details_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "error_cases",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "ground_truth",
+              "type": "TEXT"
+            },
+            {
+              "name": "xception_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "efficientnet_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "resnet_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "vit_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "consensus_prediction",
+              "type": "TEXT"
+            },
+            {
+              "name": "confidence",
+              "type": "REAL"
+            },
+            {
+              "name": "is_correct",
+              "type": "INTEGER"
+            },
+            {
+              "name": "error_category",
+              "type": "TEXT"
+            },
+            {
+              "name": "evidence_summary",
+              "type": "TEXT"
+            },
+            {
+              "name": "failure_explanation",
+              "type": "TEXT"
+            },
+            {
+              "name": "possible_improvement",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "densenet_prediction",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "experiments",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "experiment_key",
+              "type": "TEXT"
+            },
+            {
+              "name": "title",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "results_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "notes",
+              "type": "TEXT"
+            },
+            {
+              "name": "run_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "image_samples",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "file_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "file_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "blur_score",
+              "type": "REAL"
+            },
+            {
+              "name": "face_detected",
+              "type": "INTEGER"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "manipulation_type",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "license_or_provenance",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "task_subtype",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "model_evaluations",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "accuracy",
+              "type": "REAL"
+            },
+            {
+              "name": "precision_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "recall_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "f1_macro",
+              "type": "REAL"
+            },
+            {
+              "name": "f1_weighted",
+              "type": "REAL"
+            },
+            {
+              "name": "roc_auc",
+              "type": "REAL"
+            },
+            {
+              "name": "pr_auc",
+              "type": "REAL"
+            },
+            {
+              "name": "train_time_sec",
+              "type": "REAL"
+            },
+            {
+              "name": "inference_time_ms",
+              "type": "REAL"
+            },
+            {
+              "name": "model_size_mb",
+              "type": "REAL"
+            },
+            {
+              "name": "param_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "ece",
+              "type": "REAL"
+            },
+            {
+              "name": "coverage",
+              "type": "REAL"
+            },
+            {
+              "name": "abstention_rate",
+              "type": "REAL"
+            },
+            {
+              "name": "confusion_matrix_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "loss_history_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "roc_curve_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "pr_curve_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "per_class_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "evaluated_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_version",
+              "type": "TEXT"
+            },
+            {
+              "name": "training_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "precision_weighted",
+              "type": "REAL"
+            },
+            {
+              "name": "recall_weighted",
+              "type": "REAL"
+            }
+          ]
+        },
+        {
+          "name": "model_metadata",
+          "columns": [
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "name",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "architecture",
+              "type": "TEXT"
+            },
+            {
+              "name": "backbone_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_file",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_version",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "training_config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "val_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "test_metrics_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "is_selected_best",
+              "type": "INTEGER"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "multimodal_pairs",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "pair_key",
+              "type": "TEXT"
+            },
+            {
+              "name": "original_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "cleaned_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "text_sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "word_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_format",
+              "type": "TEXT"
+            },
+            {
+              "name": "image_width",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_height",
+              "type": "INTEGER"
+            },
+            {
+              "name": "image_size_bytes",
+              "type": "INTEGER"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "preprocessing_logs",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "step_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "details",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "sqlite_sequence",
+          "columns": [
+            {
+              "name": "name",
+              "type": ""
+            },
+            {
+              "name": "seq",
+              "type": ""
+            }
+          ]
+        },
+        {
+          "name": "text_datasets",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "source_filename",
+              "type": "TEXT"
+            },
+            {
+              "name": "total_rows",
+              "type": "INTEGER"
+            },
+            {
+              "name": "valid_samples",
+              "type": "INTEGER"
+            },
+            {
+              "name": "duplicate_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "invalid_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "text_column",
+              "type": "TEXT"
+            },
+            {
+              "name": "label_column",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "text_models",
+          "columns": [
+            {
+              "name": "model_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "name",
+              "type": "TEXT"
+            },
+            {
+              "name": "architecture",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_category",
+              "type": "TEXT"
+            },
+            {
+              "name": "backbone_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_file",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            },
+            {
+              "name": "description",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "text_samples",
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER"
+            },
+            {
+              "name": "sample_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "text_content",
+              "type": "TEXT"
+            },
+            {
+              "name": "cleaned_text",
+              "type": "TEXT"
+            },
+            {
+              "name": "sha256",
+              "type": "TEXT"
+            },
+            {
+              "name": "label",
+              "type": "TEXT"
+            },
+            {
+              "name": "char_length",
+              "type": "INTEGER"
+            },
+            {
+              "name": "word_count",
+              "type": "INTEGER"
+            },
+            {
+              "name": "source_group",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "split",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            }
+          ]
+        },
+        {
+          "name": "training_jobs",
+          "columns": [
+            {
+              "name": "job_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "modality",
+              "type": "TEXT"
+            },
+            {
+              "name": "model_ids_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_id",
+              "type": "TEXT"
+            },
+            {
+              "name": "dataset_name",
+              "type": "TEXT"
+            },
+            {
+              "name": "config_json",
+              "type": "TEXT"
+            },
+            {
+              "name": "status",
+              "type": "TEXT"
+            },
+            {
+              "name": "cli_command",
+              "type": "TEXT"
+            },
+            {
+              "name": "environment_note",
+              "type": "TEXT"
+            },
+            {
+              "name": "checkpoint_path",
+              "type": "TEXT"
+            },
+            {
+              "name": "error_message",
+              "type": "TEXT"
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT"
+            },
+            {
+              "name": "updated_at",
+              "type": "TEXT"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

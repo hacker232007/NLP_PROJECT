@@ -1,0 +1,894 @@
+# PROJECT TITLE
+Multimodal NLP for Deepfake Detection and Explainable Content Verification
+
+# PROJECT NAME
+TruthLens AI
+
+# 1. PROJECT OVERVIEW
+
+Build a complete, research-oriented, full-stack application called "TruthLens AI".
+
+The application must detect manipulated or misleading digital content using multimodal deep learning and NLP techniques.
+
+The system must analyze text and images together, compare their semantic consistency, detect potential image manipulation, and generate evidence-based explanations.
+
+The system must classify content into three categories:
+
+- REAL
+- FAKE
+- UNCERTAIN
+
+The application must provide:
+- Prediction and confidence score.
+- Individual text-model predictions.
+- Individual image-model predictions.
+- Multimodal fusion prediction.
+- Evidence supporting the prediction.
+- Explainability visualizations.
+- Model comparison.
+- Experimental evaluation.
+- Error analysis.
+- Downloadable research reports.
+
+This is an academic research project for a B.Tech Computer Science Engineering NLP course. It must demonstrate actual machine learning and deep learning implementations, not merely a frontend prototype.
+
+# 2. STRICT PROGRAMMING LANGUAGE REQUIREMENT
+
+PYTHON IS THE MANDATORY PROGRAMMING LANGUAGE FOR THE ENTIRE MACHINE LEARNING PROJECT.
+
+All AI, machine learning, deep learning, NLP, data processing, fusion, explainability, and evaluation implementations must be written in Python.
+
+Use the following rules:
+
+1. All text-model implementations must use Python, PyTorch, and Hugging Face Transformers.
+2. All image-model implementations must use Python, PyTorch, torchvision, or timm.
+3. All feature-level and decision-level fusion implementations must use Python.
+4. All dataset preprocessing, cleaning, augmentation, splitting, training, validation, testing, and evaluation must use Python.
+5. All experiments, ablation studies, generalization tests, and error analysis must use Python.
+6. Explainability must use Python libraries such as Captum, Grad-CAM, and other suitable XAI tools.
+7. The backend must use Python FastAPI.
+8. Use NumPy, Pandas, scikit-learn, Matplotlib, and Seaborn for analysis and evaluation.
+9. Use Google Colab with Python for computationally expensive training.
+10. Save trained checkpoints and load actual trained weights in the Python backend.
+11. React and JavaScript/TypeScript may only be used for the frontend interface. Never implement ML training, model inference, fusion, or evaluation logic in JavaScript.
+12. Gemini API may generate natural-language explanations based on actual Python model outputs. Gemini must not replace trained detection models or fabricate predictions.
+13. Provide a Python project structure with separate modules for datasets, preprocessing, text models, image models, fusion, explainability, evaluation, API routes, and configuration.
+14. Provide requirements.txt, README.md, configuration files, and reproducible execution instructions.
+15. Never show dummy predictions, fabricated accuracy, fabricated metrics, or simulated model results as genuine experimental results.
+
+# 3. TECHNOLOGY STACK
+
+Use the following architecture:
+
+Frontend:
+- React
+- Modern CSS
+- Responsive dashboard
+- Charts and data visualization
+
+Backend:
+- Python
+- FastAPI
+- Pydantic
+- REST APIs
+
+Deep Learning:
+- PyTorch
+- Hugging Face Transformers
+- torchvision
+- timm
+
+NLP:
+- Transformers
+- NLTK
+- spaCy
+- scikit-learn
+
+Image Processing:
+- OpenCV
+- Pillow
+- torchvision transforms
+
+Explainability:
+- Captum
+- Grad-CAM
+- Token attribution
+- Feature attribution
+
+Data Processing:
+- NumPy
+- Pandas
+- scikit-learn
+
+Visualization:
+- Matplotlib
+- Seaborn
+- Plotly
+
+Database:
+- SQLite
+
+AI Explanation:
+- Gemini API
+
+Training Environment:
+- Google Colab
+- Python 3.11 or a compatible supported Python version
+
+# 4. REQUIRED DEEP LEARNING MODELS
+
+Implement at least eight independent models across two modalities.
+
+## A. TEXT MODELS
+
+Implement and compare all four models:
+
+1. BERT Base
+   Model: google-bert/bert-base-uncased
+
+2. RoBERTa Base
+   Model: FacebookAI/roberta-base
+
+3. DistilBERT
+   Model: distilbert/distilbert-base-uncased
+
+4. DeBERTa-v3 Base
+   Model: microsoft/deberta-v3-base
+
+Requirements:
+- Text cleaning and preprocessing.
+- Tokenization using the corresponding tokenizer.
+- Padding and truncation.
+- Train/validation/test splits.
+- Fine-tuning for the defined text classification task.
+- Training and validation loss.
+- Predictions and confidence scores.
+- Accuracy, precision, recall, F1-score.
+- Confusion matrix.
+- Classification report.
+- ROC-AUC and PR-AUC where appropriate.
+- Model comparison dashboard.
+
+Also implement a traditional baseline:
+TF-IDF + Logistic Regression.
+
+IMPORTANT:
+Define the text classification target clearly. A misinformation or credibility label must not be incorrectly presented as proof that an image is manipulated.
+
+## B. IMAGE MODELS
+
+Implement and compare all four models:
+
+1. XceptionNet
+2. EfficientNet-B0
+3. ResNet-50
+4. Vision Transformer (ViT-B/16)
+   Model: google/vit-base-patch16-224
+
+Requirements:
+- Image loading and validation.
+- Image resizing and normalization.
+- Data augmentation on training data only.
+- Train/validation/test split.
+- Fine-tuning of pretrained models.
+- Image manipulation classification.
+- Confidence scores.
+- Accuracy, precision, recall, F1-score.
+- Confusion matrix.
+- ROC-AUC and PR-AUC where appropriate.
+- Training and validation loss.
+- Model comparison dashboard.
+
+IMPORTANT:
+These architectures are backbones, not automatically trained deepfake detectors. Fine-tune them on an appropriately labeled image or video-frame manipulation dataset. Clearly document the source and meaning of the labels.
+
+# 5. DATASET MANAGEMENT
+
+Create a dedicated Dataset Management section.
+
+The system must support CSV, JSON, and image datasets.
+
+Every sample should contain appropriate fields such as:
+
+- sample_id
+- text
+- image_path
+- text_label
+- image_label
+- overall_label
+- source
+- manipulation_type
+- language
+- dataset_name
+- split
+- license_or_provenance
+
+Dataset requirements:
+
+1. Target at least 300 labeled samples, preferably more.
+2. Use balanced classes wherever feasible.
+3. Support genuine and manipulated samples.
+4. Support correctly paired text-image samples.
+5. Display dataset size and class distribution.
+6. Identify missing values and duplicate samples.
+7. Display source and manipulation-type distribution.
+8. Provide preprocessing logs.
+9. Create reproducible train/validation/test splits, initially 70:15:15 where suitable.
+10. Prevent data leakage.
+
+For video datasets, split by original video, identity, or source group before extracting frames. Never allow frames from the same source video to leak between training and testing.
+
+Suggested datasets:
+- FaceForensics++
+- DeepFake Detection Challenge (DFDC)
+- FakeAVCeleb
+- Fakeddit
+
+Dataset rules:
+- Use appropriate licenses and documented provenance.
+- Do not treat misinformation labels as image-manipulation labels.
+- Do not pair unrelated text and images and present them as genuine multimodal examples.
+- If a dataset does not provide a required label, do not invent it.
+- Keep a record of any filtering, relabeling, or curated annotation.
+- Use consent-respecting and ethically sourced data.
+
+# 6. MULTIMODAL FUSION
+
+Implement TWO independent fusion strategies.
+
+## A. EARLY FUSION – FEATURE-LEVEL FUSION
+
+Process:
+1. Extract text embeddings using a selected trained text encoder.
+2. Extract image embeddings using a selected trained image encoder.
+3. Project both embeddings to compatible dimensions.
+4. Concatenate the embeddings.
+5. Pass the combined representation through a trainable MLP classifier.
+6. Generate the final multimodal prediction.
+
+Requirements:
+- Train the fusion classifier.
+- Save the fusion checkpoint.
+- Evaluate it on the same paired test set used for baseline comparisons.
+- Display text, image, and combined feature contributions where supported.
+
+## B. LATE FUSION – DECISION-LEVEL FUSION
+
+Process:
+1. Obtain predictions from the selected text model.
+2. Obtain predictions from the selected image model.
+3. Combine their probabilities using a weighted decision-fusion strategy.
+4. Select fusion weights using validation data only.
+5. Calibrate confidence thresholds using validation data.
+6. Generate the final prediction.
+
+Requirements:
+- Compare equal weighting and validation-selected weighting.
+- Report the selected weights.
+- Evaluate both fusion strategies.
+- Support missing modalities.
+- Handle conflicting predictions.
+- Provide an UNCERTAIN result when evidence is insufficient.
+
+Compare early fusion and late fusion on the same eligible test samples.
+
+# 7. MULTIMODAL ANALYSIS
+
+The application must accept:
+- Text only.
+- Image only.
+- Text and image together.
+
+For each input, provide:
+
+1. Text-only prediction when text is available.
+2. Image-only prediction when an image is available.
+3. Multimodal prediction when both are available.
+4. Confidence score.
+5. Model-wise predictions.
+6. Text-image semantic consistency.
+7. Evidence from each modality.
+8. Final explanation.
+9. Limitations and uncertainty.
+
+Clearly distinguish:
+- Image manipulation detection.
+- Text credibility or misinformation classification.
+- Text-image semantic inconsistency.
+
+A misleading caption does not automatically prove that the image itself is manipulated.
+
+# 8. SIX MANDATORY EXPERIMENTS
+
+Implement a dedicated Experiment Center.
+
+All experiments must use Python and actual trained models.
+
+## EXPERIMENT 1: SINGLE-MODALITY VS MULTIMODAL COMPARISON
+
+Compare:
+- TF-IDF + Logistic Regression.
+- BERT.
+- RoBERTa.
+- DistilBERT.
+- DeBERTa-v3.
+- XceptionNet.
+- EfficientNet-B0.
+- ResNet-50.
+- ViT-B/16.
+- Early fusion.
+- Late fusion.
+
+Report:
+- Accuracy.
+- Precision.
+- Recall.
+- Macro F1-score.
+- Weighted F1-score.
+- ROC-AUC where appropriate.
+- PR-AUC where appropriate.
+- Confusion matrices.
+- Training time and inference time.
+
+Use the same relevant test samples and consistent data splits for fair comparisons.
+
+## EXPERIMENT 2: FUSION STRATEGY COMPARISON
+
+Compare:
+- Early feature-level fusion.
+- Late decision-level fusion.
+
+Where computationally feasible, evaluate more than one text-image encoder combination.
+
+Report:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- AUC.
+- Confidence calibration.
+- Inference time.
+- Performance improvement or degradation relative to individual modalities.
+
+Explain why one fusion strategy performs better or worse.
+
+## EXPERIMENT 3: GENERALIZATION EXPERIMENT
+
+Test generalization across at least one suitable setting:
+
+- Unseen manipulation type.
+- Different dataset source.
+- Different language.
+- Unseen text-image combination.
+
+Use a held-out test set that is not used for model tuning.
+
+Report:
+- In-domain performance.
+- Out-of-domain performance.
+- Performance drop.
+- Class-wise metrics.
+- Generalization limitations.
+
+Do not claim cross-dataset generalization if the dataset labels or tasks are incompatible.
+
+## EXPERIMENT 4: MODALITY ABLATION STUDY
+
+Evaluate:
+1. Text + image.
+2. Text only.
+3. Image only.
+4. Both modalities with early fusion.
+5. Both modalities with late fusion.
+6. Missing text.
+7. Missing image.
+8. Incomplete or corrupted input.
+9. Conflicting text and image evidence.
+10. No usable modality.
+
+Report the effect of removing each modality.
+
+Use consistent samples where possible and clearly distinguish a missing modality from an ablated model.
+
+## EXPERIMENT 5: QUALITATIVE ERROR ANALYSIS
+
+Analyze at least 15 difficult or incorrectly classified examples, when at least 15 are available.
+
+Include cases such as:
+- Semantic mismatch.
+- Misleading captions.
+- Image manipulation.
+- Identity manipulation.
+- Synthetic or misleading content.
+- Contradictory evidence.
+- Poor image quality.
+- Ambiguous language.
+- Unseen manipulation techniques.
+
+For every example display:
+- Sample ID.
+- Ground-truth label.
+- Text-model prediction.
+- Image-model prediction.
+- Fusion prediction.
+- Confidence.
+- Correct or incorrect status.
+- Error category.
+- Evidence identified by the model.
+- Explanation of failure.
+- Possible improvement.
+
+Never manufacture difficult cases or claim that synthetic examples are real dataset errors.
+
+If fewer than 15 genuine difficult examples are available, show the available count and clearly report the limitation.
+
+## EXPERIMENT 6: EXPLANATION QUALITY EVALUATION
+
+Evaluate whether explanations actually support model decisions.
+
+Use:
+- Text token attribution.
+- Image Grad-CAM heatmaps.
+- Relevant image regions.
+- Text-image evidence comparison.
+- Human relevance assessment where feasible.
+- Faithfulness checks.
+- Deletion/insertion tests where applicable.
+- Localization metrics only when ground-truth masks or annotations exist.
+
+Display:
+- Highlighted words.
+- Highlighted image regions.
+- Evidence supporting the prediction.
+- Evidence contradicting the prediction.
+- Explanation quality assessment.
+
+Do not claim that attention weights or Grad-CAM heatmaps alone prove a model's reasoning.
+
+# 9. EVALUATION METRICS
+
+Implement a complete Python evaluation module.
+
+Required metrics:
+
+- Accuracy.
+- Precision.
+- Recall.
+- Macro F1-score.
+- Weighted F1-score.
+- Per-class precision, recall, and F1-score.
+- Confusion matrix.
+- ROC-AUC where appropriate.
+- PR-AUC where appropriate.
+- Training and validation loss.
+- Training time.
+- Inference time.
+- Model size.
+- Parameter count.
+- Confidence calibration.
+- Selective prediction performance.
+
+For the three-class REAL / FAKE / UNCERTAIN system:
+
+Distinguish between the model's underlying REAL/FAKE classification and the system's ability to abstain when evidence is insufficient.
+
+Report:
+- Prediction coverage.
+- Abstention rate.
+- Accuracy or other metrics on covered samples.
+- Performance across confidence thresholds.
+
+Do not silently count an UNCERTAIN prediction as a correct REAL or FAKE prediction.
+
+Create:
+- Model comparison tables.
+- Confusion matrix charts.
+- ROC curves.
+- Precision-recall curves.
+- Training/validation loss charts.
+- Fusion comparison charts.
+- Ablation charts.
+- Generalization comparison charts.
+
+Only display actual computed metrics.
+
+# 10. EXPLAINABILITY MODULE
+
+Build a dedicated Explainability page.
+
+For text:
+- Highlight influential words or tokens.
+- Display positive and negative evidence.
+- Explain important semantic inconsistencies.
+
+For images:
+- Generate Grad-CAM heatmaps where supported.
+- Highlight relevant image regions.
+- Display original and heatmap images side by side.
+
+For multimodal input:
+- Compare the textual claim with image evidence.
+- Identify semantic inconsistencies.
+- Display modality-wise contributions where technically supported.
+- Explain disagreements between models.
+
+Every explanation must be based on actual model outputs and available evidence.
+
+# 11. GEMINI API INTEGRATION
+
+Integrate Gemini API as an explanation assistant.
+
+Gemini must:
+- Receive actual Python model predictions.
+- Receive confidence scores.
+- Receive relevant evidence and attribution outputs.
+- Generate concise, understandable explanations.
+- Explain disagreements between modalities.
+- Describe limitations and uncertainty.
+- Generate a human-readable verification summary.
+
+Gemini must NOT:
+- Replace the trained deep-learning classifiers.
+- Generate fabricated confidence scores.
+- Invent evidence.
+- Claim that an image is manipulated without supporting model evidence.
+- Present unverified external facts as confirmed.
+
+Keep API keys on the server side using environment variables. Never expose API keys in frontend code or source control.
+
+# 12. APPLICATION PAGES AND USER INTERFACE
+
+Build a professional, modern, responsive research dashboard.
+
+Use a clean dark-and-light compatible theme, clear typography, accessible controls, and consistent spacing.
+
+Create the following pages:
+
+## A. Dashboard
+Show:
+- Total dataset samples.
+- Number of trained models.
+- Best-performing text model.
+- Best-performing image model.
+- Best-performing fusion model.
+- Latest experiments.
+- Overall performance charts.
+- Recent analyses.
+
+Do not display fabricated values. Use empty states until real results are available.
+
+## B. New Analysis
+Provide:
+- Text input box.
+- Image upload.
+- Optional sample selection from dataset.
+- Analyze button.
+- Input validation.
+- Loading status.
+- Error handling.
+
+## C. Text Model Comparison
+Show:
+- Four text models.
+- Individual performance metrics.
+- Predictions.
+- Confidence.
+- Comparison charts.
+
+## D. Image Model Comparison
+Show:
+- Four image models.
+- Individual performance metrics.
+- Predictions.
+- Confidence.
+- Image visualization.
+- Comparison charts.
+
+## E. Multimodal Analysis
+Show:
+- Text prediction.
+- Image prediction.
+- Early fusion prediction.
+- Late fusion prediction.
+- Final prediction.
+- Confidence.
+- Modality consistency.
+- Evidence and explanation.
+
+## F. Experiment Center
+Include all six mandatory experiments with:
+- Experiment description.
+- Run status.
+- Dataset split.
+- Model configuration.
+- Results.
+- Charts.
+- Exportable tables.
+
+## G. Explainability
+Show:
+- Token attribution.
+- Grad-CAM.
+- Evidence highlighting.
+- Multimodal explanation.
+- Explanation quality results.
+
+## H. Error Analysis
+Show:
+- Difficult examples.
+- Misclassified samples.
+- Error categories.
+- Model disagreements.
+- At least 15 cases when available.
+
+## I. Dataset Management
+Show:
+- Dataset upload.
+- Dataset summary.
+- Class distribution.
+- Missing values.
+- Duplicate records.
+- Preprocessing logs.
+- Split information.
+- Dataset provenance.
+
+## J. Research Reports
+Generate:
+- Experiment reports.
+- Model comparison reports.
+- Ablation reports.
+- Generalization reports.
+- Error analysis reports.
+- Explanation quality reports.
+
+Support export to CSV and PDF where practical.
+
+## K. About Project
+Show:
+- Research motivation.
+- Problem statement.
+- Research question.
+- Objectives.
+- Methodology.
+- Models.
+- Datasets.
+- Limitations.
+- Ethical considerations.
+
+# 13. BACKEND API REQUIREMENTS
+
+Build a Python FastAPI backend with modular API routes.
+
+Suggested endpoints:
+
+- GET /health
+- GET /models
+- POST /dataset/upload
+- GET /dataset/summary
+- POST /analyze/text
+- POST /analyze/image
+- POST /analyze/multimodal
+- GET /experiments
+- POST /experiments/run
+- GET /experiments/results
+- GET /explainability/{sample_id}
+- GET /error-analysis
+- GET /reports
+
+Implement:
+- Input validation.
+- File type and size validation.
+- Clear error messages.
+- Model loading and caching.
+- CPU/GPU device selection.
+- Checkpoint availability checks.
+- Logging.
+- Reproducible configurations.
+
+Never return fabricated predictions when a model or checkpoint is unavailable. Return a clear status such as "model_not_trained" or "checkpoint_missing".
+
+# 14. PYTHON PROJECT STRUCTURE
+
+Organize the backend using a modular structure similar to:
+
+truthlens-ai/
+│
+├── frontend/
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── config.py
+│   │   ├── api/
+│   │   │   ├── routes_analysis.py
+│   │   │   ├── routes_dataset.py
+│   │   │   ├── routes_experiments.py
+│   │   │   ├── routes_explainability.py
+│   │   │   └── routes_reports.py
+│   │   ├── datasets/
+│   │   ├── preprocessing/
+│   │   ├── models/
+│   │   │   ├── text/
+│   │   │   ├── image/
+│   │   │   └── fusion/
+│   │   ├── explainability/
+│   │   ├── evaluation/
+│   │   ├── services/
+│   │   └── database/
+│   ├── checkpoints/
+│   ├── requirements.txt
+│   └── README.md
+│
+├── notebooks/
+│   ├── 01_dataset_preprocessing.ipynb
+│   ├── 02_text_models.ipynb
+│   ├── 03_image_models.ipynb
+│   ├── 04_early_fusion.ipynb
+│   ├── 05_late_fusion.ipynb
+│   ├── 06_experiments.ipynb
+│   └── 07_explainability.ipynb
+│
+├── data/
+│
+├── reports/
+│
+└── README.md
+
+Adapt this structure if needed, but keep the Python modules separated and maintainable.
+
+# 15. TRAINING AND COMPUTATIONAL REQUIREMENTS
+
+Use Google Colab for model training when required.
+
+The application must:
+- Support CPU and CUDA.
+- Use batch sizes suitable for available GPU memory.
+- Use checkpoint saving.
+- Use early stopping where appropriate.
+- Use reproducible random seeds.
+- Record training configurations.
+- Support loading saved checkpoints.
+- Separate training code from inference code.
+- Avoid retraining all eight models every time the application starts.
+
+Provide independent Python training notebooks or scripts for each model family.
+
+If all eight models cannot be trained in one session, support staged training and checkpoint registration.
+
+Do not claim a model is trained until its training process has completed and its checkpoint has been saved and validated.
+
+# 16. SECURITY, PRIVACY, AND ETHICS
+
+Implement:
+- Secure API key management.
+- File upload validation.
+- Safe file storage.
+- Privacy-conscious data handling.
+- Dataset provenance documentation.
+- Consent-respecting media usage.
+- Bias and language limitations.
+- Clear warnings against treating model predictions as definitive proof.
+
+The system is an assistive verification tool, not an absolute truth detector.
+
+# 17. FINAL DELIVERABLES
+
+The completed project must provide:
+
+1. Working source code.
+2. Python FastAPI backend.
+3. React frontend.
+4. Eight model implementations.
+5. Trained model checkpoints where training has been completed.
+6. Dataset description and preprocessing documentation.
+7. Early and late fusion implementations.
+8. Results of all six mandatory experiments.
+9. Confusion matrices and performance charts.
+10. Modality ablation results.
+11. Generalization evaluation.
+12. Analysis of at least 15 difficult examples when available.
+13. Explainability visualizations and evaluation.
+14. Gemini explanation integration.
+15. requirements.txt.
+16. README with complete setup instructions.
+17. IEEE-style research paper in Word/PDF.
+18. Presentation slides.
+19. Working project demonstration.
+
+# 18. DEVELOPMENT PHASES
+
+Build the application in the following phases.
+
+PHASE 1 – FRONTEND AND APPLICATION FOUNDATION
+- Create the complete responsive dashboard.
+- Create all required pages and navigation.
+- Build dataset management interface.
+- Build experiment and result interfaces.
+- Set up the frontend-to-Python-backend communication structure.
+- Use honest empty states where no real data exists.
+
+PHASE 2 – PYTHON BACKEND
+- Set up FastAPI.
+- Create modular Python architecture.
+- Implement dataset upload and preprocessing.
+- Implement API endpoints.
+- Verify frontend-backend communication.
+
+PHASE 3 – TEXT AND IMAGE MODELS
+- Implement the four text models.
+- Implement the four image models.
+- Create training notebooks in Python.
+- Save checkpoints.
+- Integrate trained checkpoints into the backend.
+- Add model-wise inference.
+
+PHASE 4 – MULTIMODAL FUSION
+- Implement early feature fusion.
+- Implement late decision fusion.
+- Add confidence and uncertainty handling.
+- Integrate multimodal predictions.
+
+PHASE 5 – EXPERIMENTS AND EVALUATION
+- Implement all six mandatory experiments.
+- Generate actual performance metrics.
+- Create comparison charts.
+- Implement ablation and generalization testing.
+- Implement difficult-case error analysis.
+
+PHASE 6 – EXPLAINABILITY AND GEMINI
+- Implement text attribution.
+- Implement Grad-CAM.
+- Implement multimodal evidence explanations.
+- Integrate Gemini using actual model outputs.
+- Evaluate explanation quality.
+
+PHASE 7 – REPORTING AND FINAL TESTING
+- Generate downloadable reports.
+- Verify all pages and API endpoints.
+- Test the complete analysis pipeline.
+- Prepare the IEEE research paper.
+- Prepare presentation slides.
+- Prepare the demonstration.
+
+# 19. IMPORTANT IMPLEMENTATION RULES
+
+1. Do not build only a static UI or frontend prototype.
+2. Do not implement machine learning in JavaScript.
+3. Python must handle every AI/ML task.
+4. Do not generate fake metrics, fake datasets, or fabricated predictions.
+5. Do not claim all eight models are trained without verified checkpoints.
+6. Do not use unrelated text-image pairs for multimodal training.
+7. Do not leak samples between training and testing.
+8. Clearly label features that are implemented, pending, or unavailable.
+9. Keep the code modular, readable, and documented.
+10. Make the project reproducible.
+11. Prioritize working functionality over decorative features.
+12. If an external model or dataset is unavailable, explain the limitation and provide an integration point rather than pretending it works.
+
+# 20. FIRST ACTION
+
+Start by building PHASE 1 and the initial Python backend foundation.
+
+First:
+- Generate the complete application structure.
+- Create the responsive frontend.
+- Create the Python FastAPI backend structure.
+- Create the API communication layer.
+- Create all navigation pages.
+- Provide a working preview.
+- Provide the exact files created and their locations.
+- Provide commands to run the frontend and Python backend.
+
+Do not attempt to put deep-learning training inside the React application.
+
+After Phase 1, proceed phase by phase. Preserve working files and components. Do not replace completed modules unnecessarily.
+
+For every phase, explain:
+- What has been implemented.
+- Which files were created or modified.
+- Which dependencies must be installed.
+- Which commands must be executed.
+- What has been tested successfully.
+- What remains pending.
+
+The final goal is a genuine Python-based multimodal deepfake detection and explainable content verification research system, not just a visually attractive demonstration.
